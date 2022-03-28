@@ -15,6 +15,7 @@ So the software filters only the useful information and after that if is necessa
 
 > > **Close program** -> it closes the program
 
+
 > ### 2. Edit
 
 > > **Undo** -> Undo the last operation. It can be used many times which will remove one by one all of the previous operation. Shortcut: **Ctrl + U**
@@ -24,6 +25,7 @@ So the software filters only the useful information and after that if is necessa
 > > **Copy Selected** -> Copy the current selected row.
 
 > > **Paste** -> Paste the content of text inside the application. It will remove and replace previous text from the application. Shortcut:  **Ctrl + P**
+
 
 > ### 3. Tools
 
@@ -35,7 +37,8 @@ So the software filters only the useful information and after that if is necessa
 
 > > **Template counter** -> Replace menu give access to the replace placeholder by incrementing number: **Ctrl + 4**
 
-> ### 3. View
+
+> ### 4. View
 
 > > **Default Theme** -> Default light theme of the application.
 
@@ -45,7 +48,8 @@ So the software filters only the useful information and after that if is necessa
 
 > > **Big text size** -> Bigger text size for all components. Text size is 15 px
 
-> ### 4. Help
+
+> ### 5. Help
 
 > > **About** -> General information for the application like version and repository url. 
 

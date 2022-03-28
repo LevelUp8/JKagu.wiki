@@ -11,7 +11,7 @@ So the software filters only the useful information and after that if is necessa
 
 > > **Append (Open) file** -> open file, if it is used several times it appends files one after another. Shortcut: **Ctrl + A**
 
-> > **Save file** -> saving the current file modified by the application. For now it save only as text files (.txt). Shortcut: **Ctrl + S**
+> > **Save file** -> Saving the current file modified by the application. Save only as text files (.txt). Shortcut: **Ctrl + S**
 
 > > **Close program** -> it closes the program
 

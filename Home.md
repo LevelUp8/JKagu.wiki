@@ -34,7 +34,7 @@ Official website with examples: http://jkagu.tk/#/home
 
 > ### 3. Tools
 
-> >  -> Search menu (default) give access to search and advanced search operations. Shortcut: **Ctrl + 1**
+> > **[Search](https://github.com/LevelUp8/JKagu/wiki/Search)** -> Search menu (default) give access to search and advanced search operations. Shortcut: **Ctrl + 1**
 
 > > **Search from until** -> Search menu give access to search from element until element. Shortcut: **Ctrl + 2**
 

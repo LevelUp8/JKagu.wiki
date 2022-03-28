@@ -4,7 +4,6 @@ JKagu is a search replace software with GUI interface.
 
 So the software filters only the useful information and after that if is necessary to make replacements.
 
-
 # The applications has several functionality:
 
 > ### 1. File

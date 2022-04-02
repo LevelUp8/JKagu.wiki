@@ -8,7 +8,12 @@ So the software filters only the useful information and after that if is necessa
 
 Official website with examples: http://jkagu.tk/#/home
 
-# The applications has several functionality:
+# Functionalities:
+
+The application has Select area where user can perform normal select, query select and from until select. The idea is to filter out the rows of the text which are not important. After that there is replace area which has drop down and many functionalities like replace all occurrences of a word in each row, split row based on separators or adding to the beginning/end of each row a string. For the full list of possibilities please see **[Replace](https://github.com/LevelUp8/JKagu/wiki/Replace)**.
+
+
+# Top menus:
 
 ### 1. File
 
@@ -34,7 +39,7 @@ Official website with examples: http://jkagu.tk/#/home
 
 ### 3. Tools
 
-> **[Find and Replace](https://github.com/LevelUp8/JKagu/wiki/Find-and-Replace)** -> Replace menu (default) give access to different replace options. Shortcut: **Ctrl + 1**
+> **[Replace](https://github.com/LevelUp8/JKagu/wiki/Replace)** -> Replace menu (default) give access to different replace options. Shortcut: **Ctrl + 1**
 
 > **[Template counter](https://github.com/LevelUp8/JKagu/wiki/Template-counter)** -> Replace menu give access to the replace placeholder by incrementing number: **Ctrl + 2**
 

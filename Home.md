@@ -29,6 +29,8 @@ The application has **[Select](https://github.com/LevelUp8/JKagu/wiki/Select)** 
 
 > **Undo** -> Undo the last operation. It can be used many times which will remove one by one all of the previous operation. Shortcut: **Ctrl + U**
 
+> **Restore Initial Text** -> Restore the initial text
+
 > **Copy** -> Copy the current modified text. Shortcut: **Ctrl + C**
 
 > **Copy Selected** -> Copy the current selected row.

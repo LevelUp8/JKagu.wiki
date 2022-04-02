@@ -10,7 +10,7 @@ Official website with examples: http://jkagu.tk/#/home
 
 # Functionalities:
 
-The application has Select area where user can perform normal select, query select and from until select. The idea is to filter out the rows of the text which are not important. After that there is replace area which has drop down and many functionalities like replace all occurrences of a word in each row, split row based on separators or adding to the beginning/end of each row a string. For the full list of possibilities please see **[Replace](https://github.com/LevelUp8/JKagu/wiki/Replace)**.
+The application has **[Select](https://github.com/LevelUp8/JKagu/wiki/Select)** area where user can perform normal select, query select and from until select. The idea is to filter out the rows of the text which are not important. After that there is replace area which has drop down and many functionalities like replace all occurrences of a word in each row, split row based on separators or adding to the beginning/end of each row a string. For the full list of possibilities please see **[Replace](https://github.com/LevelUp8/JKagu/wiki/Replace)**. At the bottom there is the text itself. User can copy it or can save it as txt file. The application is not created as normal editor with purpose to be as light as possible. It can show hundreds of tousend of rows without problem.
 
 
 # Top menus:

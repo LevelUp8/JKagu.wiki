@@ -34,13 +34,9 @@ Official website with examples: http://jkagu.tk/#/home
 
 ### 3. Tools
 
-> **[Search](https://github.com/LevelUp8/JKagu/wiki/Search)** -> Search menu (default) give access to search and advanced search operations. Shortcut: **Ctrl + 1**
+> **[Find and Replace](https://github.com/LevelUp8/JKagu/wiki/Find-and-Replace)** -> Replace menu (default) give access to different replace options. Shortcut: **Ctrl + 1**
 
-> **[Search from until](https://github.com/LevelUp8/JKagu/wiki/Search-from-until)** -> Search menu give access to search from element until element. Shortcut: **Ctrl + 2**
-
-> **[Find and Replace](https://github.com/LevelUp8/JKagu/wiki/Find-and-Replace)** -> Replace menu (default) give access to different replace options. Shortcut: **Ctrl + 3**
-
-> **[Template counter](https://github.com/LevelUp8/JKagu/wiki/Template-counter)** -> Replace menu give access to the replace placeholder by incrementing number: **Ctrl + 4**
+> **[Template counter](https://github.com/LevelUp8/JKagu/wiki/Template-counter)** -> Replace menu give access to the replace placeholder by incrementing number: **Ctrl + 2**
 
 ***
 
